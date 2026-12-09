@@ -7,11 +7,24 @@ export interface Project {
   tech: string
   symbol: string
   style: 'map' | 'python' | 'cpp' | 'react' | 'legacy'
+  linkLabel?: string
 }
 
 export const projects: Project[] = [
   {
     number: '01',
+    url: 'https://arbotech-tecnologia.vercel.app',
+    tag: 'FULL-STACK · SAÚDE PÚBLICA',
+    title: 'Arbotech — Vigilância de Arboviroses',
+    description:
+      'Plataforma full-stack para vigilância de dengue, zika e chikungunya em Saquarema: o cidadão denuncia focos com foto e GPS, o agente de saúde se identifica no portão e a gestão acompanha tudo em mapa de calor. Projeto de extensão com equipe de 8, app no ar e vídeo de apresentação.',
+    tech: 'React · TypeScript · Django · Supabase · Vercel',
+    symbol: '⬢',
+    style: 'react',
+    linkLabel: 'Ver o projeto',
+  },
+  {
+    number: '02',
     url: 'https://github.com/cwcasado/Algoritmos_sort',
     tag: 'ALGORITMOS',
     title: 'Algoritmos de ordenação',
@@ -22,7 +35,7 @@ export const projects: Project[] = [
     style: 'map',
   },
   {
-    number: '02',
+    number: '03',
     url: 'https://github.com/cwcasado/algoritmos-segundo-per-odo-lista-4',
     tag: 'LÓGICA & PRÁTICA',
     title: 'Funções recursivas',
@@ -33,7 +46,7 @@ export const projects: Project[] = [
     style: 'python',
   },
   {
-    number: '03',
+    number: '04',
     url: 'https://github.com/cwcasado/Exerc-cio-algoritmo',
     tag: 'FUNDAMENTOS',
     title: 'Explorando matrizes',
@@ -44,7 +57,7 @@ export const projects: Project[] = [
     style: 'cpp',
   },
   {
-    number: '04',
+    number: '05',
     url: 'https://github.com/cwcasado/Aula03_-React-Vite-Docker-portf-lio',
     tag: 'FRONT-END',
     title: 'Portfólio em React + Vite',
@@ -55,7 +68,7 @@ export const projects: Project[] = [
     style: 'react',
   },
   {
-    number: '05',
+    number: '06',
     url: 'https://github.com/cwcasado/Migra-o-',
     tag: 'ENGENHARIA DE SOFTWARE',
     title: 'Migração de sistemas',
@@ -66,7 +79,7 @@ export const projects: Project[] = [
     style: 'legacy',
   },
   {
-    number: '06',
+    number: '07',
     url: 'https://github.com/cwcasado/meu-portifolio',
     tag: 'ESTE SITE',
     title: 'Este portfólio no GitHub',
@@ -79,6 +92,7 @@ export const projects: Project[] = [
 ]
 
 export const GITHUB_URL = 'https://github.com/cwcasado'
+export const INSTAGRAM_URL = 'https://www.instagram.com/cw_unidev'
 
 export interface SkillGroup {
   label: string

@@ -21,7 +21,7 @@
 
 ## 2. Resumo
 
-Landing page de portfólio pessoal desenvolvida com React, TypeScript e Vite. A página apresenta o aluno, seis projetos reais hospedados no GitHub, um bloco de habilidades, seção de contato e dois tipos de mídia local (foto e trilha sonora autoral). O projeto segue HTML semântico, layout responsivo com menu mobile acessível e pipeline de CI/CD com publicação automática no GitHub Pages.
+Landing page de portfólio pessoal desenvolvida com React, TypeScript e Vite. A página apresenta o aluno, sete projetos — incluindo o Arbotech, plataforma full-stack de vigilância de arboviroses —, um bloco de habilidades, seção de contato e dois tipos de mídia local (foto e trilha sonora autoral). O projeto segue HTML semântico, layout responsivo com menu mobile acessível e pipeline de CI/CD com publicação automática no GitHub Pages.
 
 Documentação complementar em [`docs/`](docs/): relatório técnico ([`RELATORIO-P1.md`](docs/RELATORIO-P1.md)) e checklist de requisitos ([`REQUISITOS.md`](docs/REQUISITOS.md)).
 
@@ -39,8 +39,8 @@ Documentação complementar em [`docs/`](docs/): relatório técnico ([`RELATORI
 |---|---|---|
 | Página inicial com apresentação | ✅ | `src/Hero.tsx` — nome, descrição, link para projetos |
 | Seção sobre | ✅ | `src/Sobre.tsx` — trajetória e objetivo |
-| Pelo menos 3 projetos reais | ✅ (6 projetos) | `src/data/projects.ts` + `src/Projetos.tsx` |
-| Contato pelo GitHub | ✅ | `src/Contato.tsx` → https://github.com/cwcasado |
+| Pelo menos 3 projetos reais | ✅ (7 projetos) | `src/data/projects.ts` + `src/Projetos.tsx` |
+| Contato pelo GitHub e Instagram | ✅ | `src/Contato.tsx` → GitHub e Instagram (@cw_unidev) |
 | Menu funcional em telas estreitas | ✅ | `src/Header.tsx` — botão hamburger com `aria-expanded`, fecha com Escape |
 | HTML semântico | ✅ | `header`, `nav`, `main`, `section`, `article`, `aside`, `footer` |
 | Foto pessoal + 2º tipo de mídia | ✅ | `public/perfil-carlos.jpg` (+ WebP) e trilha `Neon Afterhours` (MP3 servido, WAV como fallback) |
@@ -74,8 +74,8 @@ Sem API, banco de dados ou Docker — site 100% estático.
 │   ├── Header.tsx          # marca + menu mobile acessível
 │   ├── Hero.tsx            # apresentação + foto (WebP com fallback)
 │   ├── Sobre.tsx           # biografia
-│   ├── Projetos.tsx        # 6 cards + bloco de habilidades + player
-│   ├── Contato.tsx         # chamada para o GitHub
+│   ├── Projetos.tsx        # 7 cards + bloco de habilidades + player
+│   ├── Contato.tsx         # chamada para o GitHub e o Instagram
 │   ├── Footer.tsx          # rodapé
 │   ├── data/projects.ts    # dados dos projetos e habilidades
 │   ├── App.css / index.css # estilos e responsividade

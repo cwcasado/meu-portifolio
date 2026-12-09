@@ -32,7 +32,7 @@ export default function Projetos() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Ver repositório <span aria-hidden="true">↗</span>
+                {project.linkLabel ?? 'Ver repositório'} <span aria-hidden="true">↗</span>
                 <span className="sr-only">: {project.title} (abre em nova aba)</span>
               </a>
             </div>
